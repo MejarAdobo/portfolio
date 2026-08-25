@@ -15,7 +15,7 @@ To recreate this project with the same configuration:
 
 ```sh
 # recreate this project
-bun x sv@0.17.0 create --template minimal --types ts --add tailwindcss="plugins:typography" --install bun .
+bun x sv@1.0.0-next.5 create --template minimal --types ts --add prettier eslint --install bun .
 ```
 
 ## Developing
