@@ -8,15 +8,6 @@
 	flex-direction: column;
 	text-align: center;
 
-	/* Link */
-	a {
-		text-decoration: none;
-	}
-
-	a:hover {
-		text-decoration: underline;
-	}
-
 	/* Email Button */
 	button {
 		font-weight: normal;
@@ -30,12 +21,35 @@
 	}
 }
 
-/* Not Classes */
+/* Projects */
+.projects {
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: center;
+	margin-top: 2rem;
+}
 
+/* Card */
+.card {
+	border: 2px solid;
+	padding: 5px 15px;
+	margin: 5px;
+	width: 450px;
+
+	img {
+		width: 99%;
+		background-color: red;
+		margin: 10px 0;
+		border: 2px solid;
+	}
+}
+
+/* Not Classes */
 main {
-	max-width: 1000px;
+	width: 1000px;
 	margin: 0 auto;
 	display: flex;
+	flex-direction: column;
 	justify-content: center;
 }
 
@@ -45,6 +59,27 @@ p {
 	color: oklch(0.2308 0 0);
 }
 
+hr {
+	width: 100%;
+}
+
+footer {
+	display: flex;
+	justify-content: center;
+	gap: 1rem;
+	align-items: center;
+}
+
+/* Link */
+a {
+	text-decoration: none;
+}
+
+a:hover {
+	text-decoration: underline;
+}
+
+/* Copy this from https://piccalil.li/blog/a-more-modern-css-reset/ */
 /* Prevent font size inflation */
 html {
 	-moz-text-size-adjust: none;
