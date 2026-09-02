@@ -24,14 +24,67 @@
 	<!-- Projects -->
 	<div class="projects">
 		<div class="card">
-			<a href="https://github.com/MejarAdobo/GoldStarBoard"><h2>GoldStarBoard</h2></a>
+			<a href="https://github.com/MejarAdobo/GoldStarBoard" class="card-link"
+				><h2>GoldStarBoard</h2></a
+			>
 			<img src={gsb} alt="GSB" />
-			<p>Lorem Impsum</p>
+			<div>
+				<p>
+					This project started as my final project for my mobile course in ITAS: Web and Mobile
+					Development Program at Vancouver Island University.
+				</p>
+				<p>
+					It use to consist of an Expo React app as my mobile client and a Django app ad my REST API
+					server and scraper.
+				</p>
+				<p>
+					After I graduated from VIU. I have decided to turn this into a monorepo which contains a
+					web app, an api app, a cron app, and a plan mobile app.
+				</p>
+				<p>
+					All the application inside the monorepo are the Web app that display the leaderboard, the
+					API app that serves the data, the CRON app that scrape the needed data I need from the
+					weather underground website and also do the ranking logic every day, and a Postgres DB
+					inside a Docker Container.
+				</p>
+				<p>
+					All the application are running with a docker compose inside my Ubuntu VM in my home
+					server.
+				</p>
+			</div>
+
+			<a href="https://github.com/MejarAdobo/GoldStarBoard" class="button-link"
+				>View Source in GitHub</a
+			>
 		</div>
 		<div class="card">
-			<a href="https://github.com/MejarAdobo/cubiture"><h2>Cubiture</h2></a>
+			<a href="https://github.com/MejarAdobo/cubiture" class="card-link"><h2>Cubiture</h2></a>
 			<img src={cubiture} alt="Cubiture" />
-			<p>Lorem Impsum</p>
+			<div>
+				<p>
+					This is my project for my Final Project course in ITAS: Web and Mobile Development at
+					Vancouver Island University.
+				</p>
+				<p>
+					This is a Tauri desktop app for providing an estimated building measurement of a 3D model
+					of a building.
+				</p>
+				<p>
+					This app only works for obj file that are produced from WebODM which uses drone images
+					taken during the project development to create 3D Models.
+				</p>
+				<p>
+					I have heavily used Claude Code for this project, mostly with creating the Python
+					Sideprocess that analyzes the 3D model and doing the file interaction since I do not know
+					Rust.
+				</p>
+				<p>
+					I have mostly done in this project is creating the UI, learning how to do CI/CD with
+					GitHub Actions, learning WebODM, doing testing, fixing the bugs, and providing context to
+					Claude.
+				</p>
+			</div>
+			<a href="https://github.com/MejarAdobo/cubiture" class="button-link">View Source in GitHub</a>
 		</div>
 	</div>
 

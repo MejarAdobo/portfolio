@@ -19,14 +19,24 @@
 	button:hover {
 		text-decoration: underline;
 	}
+
+	a:hover {
+		text-decoration: underline;
+	}
 }
 
 /* Projects */
 .projects {
 	display: flex;
-	flex-wrap: wrap;
-	justify-content: center;
+	flex-direction: column;
 	margin-top: 2rem;
+	justify-content: center;
+	align-items: center;
+
+	@media (min-width: 640px) {
+		flex-direction: row;
+		flex-wrap: wrap;
+	}
 }
 
 /* Card */
@@ -34,20 +44,41 @@
 	border: 2px solid;
 	padding: 5px 15px;
 	margin: 5px;
-	width: 450px;
+	width: clamp(250px, 100%, 450px);
+	font-size: clamp(1rem, 2vw, 1.25rem);
 
 	img {
 		width: 99%;
-		background-color: red;
 		margin: 10px 0;
 		border: 2px solid;
 	}
 }
 
+.button-link {
+	border: 2px solid;
+	padding: 10px 15px;
+	margin: 10px 0;
+	width: max-content;
+	color: inherit;
+	display: block;
+
+	a:hover {
+		text-decoration: none;
+	}
+}
+
+.card-link {
+	color: inherit;
+}
+
+.card-link:hover {
+	text-decoration: underline;
+}
+
 /* Not Classes */
 main {
-	width: 1000px;
-	margin: 0 auto;
+	width: clamp(250px, 85%, 1000px);
+	margin-inline: auto;
 	display: flex;
 	flex-direction: column;
 	justify-content: center;
@@ -55,7 +86,8 @@ main {
 
 /* Set default text color */
 h1,
-p {
+p,
+a {
 	color: oklch(0.2308 0 0);
 }
 
@@ -73,10 +105,6 @@ footer {
 /* Link */
 a {
 	text-decoration: none;
-}
-
-a:hover {
-	text-decoration: underline;
 }
 
 /* Copy this from https://piccalil.li/blog/a-more-modern-css-reset/ */
@@ -98,9 +126,9 @@ h3 {
 /* Set core body defaults */
 body {
 	font-family: Karla, sans-serif;
-	min-height: 100vh;
+	min-height: 100dvh;
 	line-height: 1.5;
-	background-color: oklch(0.9158 0 0);
+	background-color: oklch(0.9497 0.0084 56.31);
 }
 
 /* Set shorter line heights on headings and interactive elements */
