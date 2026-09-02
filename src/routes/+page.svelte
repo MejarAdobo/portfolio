@@ -102,8 +102,6 @@
 		<p>•</p>
 		<a href="https://www.linkedin.com/in/mejares-ebes">LinkedIn</a>
 		<p>•</p>
-		<button
-			onclick={backToTop}>Back to Top</button
-		>
+		<button onclick={backToTop}>Back to Top</button>
 	</footer>
 </main>
