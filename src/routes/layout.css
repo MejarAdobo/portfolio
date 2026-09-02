@@ -1,3 +1,15 @@
+@font-face {
+	font-family: 'Roboto-Mono';
+	src: url('/Roboto-Mono.woff2');
+	font-style: normal;
+}
+
+:root {
+	--light: oklch(0.9497 0.0084 56.31);
+	--dark: oklch(0.2308 0 0);
+	--accent: #57534d;
+}
+
 /* Classes */
 
 /* About Section */
@@ -7,6 +19,7 @@
 	align-items: center;
 	flex-direction: column;
 	text-align: center;
+	font-size: clamp(0.85rem, 1vw, 1rem);
 
 	/* Email Button */
 	button {
@@ -36,6 +49,7 @@
 	@media (min-width: 640px) {
 		flex-direction: row;
 		flex-wrap: wrap;
+		align-items: normal;
 	}
 }
 
@@ -61,9 +75,12 @@
 	width: max-content;
 	color: inherit;
 	display: block;
+	font-size: clamp(0.8rem, 2vw, 1rem);
 
-	a:hover {
-		text-decoration: none;
+	&:hover {
+		background-color: var(--accent);
+		color: var(--light);
+		border-color: var(--dark);
 	}
 }
 
@@ -73,6 +90,12 @@
 
 .card-link:hover {
 	text-decoration: underline;
+}
+
+.card-desc {
+	p {
+		font-size: clamp(0.75rem, 2vw, 1rem);
+	}
 }
 
 /* Not Classes */
@@ -88,7 +111,7 @@ main {
 h1,
 p,
 a {
-	color: oklch(0.2308 0 0);
+	color: var(--dark);
 }
 
 hr {
@@ -100,6 +123,21 @@ footer {
 	justify-content: center;
 	gap: 1rem;
 	align-items: center;
+
+	a:hover {
+		text-decoration: underline;
+	}
+
+	button {
+		font-weight: normal;
+		width: max-content;
+		background-color: inherit;
+		border: none;
+	}
+
+	button:hover {
+		text-decoration: underline;
+	}
 }
 
 /* Link */
@@ -113,6 +151,7 @@ html {
 	-moz-text-size-adjust: none;
 	-webkit-text-size-adjust: none;
 	text-size-adjust: none;
+	font-family: 'Roboto-Mono';
 }
 
 /* Remove default margin in favour of better control in authored CSS */
@@ -125,10 +164,9 @@ h3 {
 
 /* Set core body defaults */
 body {
-	font-family: Karla, sans-serif;
 	min-height: 100dvh;
 	line-height: 1.5;
-	background-color: oklch(0.9497 0.0084 56.31);
+	background-color: var(--light);
 }
 
 /* Set shorter line heights on headings and interactive elements */

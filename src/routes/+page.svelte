@@ -6,6 +6,12 @@
 	const copyEmail = () => {
 		navigator.clipboard.writeText('momoy.dev@proton.me');
 	};
+
+	// Back to Top
+	const backToTop = () => {
+		document.body.scrollTop = 0;
+		document.documentElement.scrollTop = 0;
+	};
 </script>
 
 <main>
@@ -28,7 +34,7 @@
 				><h2>GoldStarBoard</h2></a
 			>
 			<img src={gsb} alt="GSB" />
-			<div>
+			<div class="card-desc">
 				<p>
 					This project started as my final project for my mobile course in ITAS: Web and Mobile
 					Development Program at Vancouver Island University.
@@ -60,7 +66,7 @@
 		<div class="card">
 			<a href="https://github.com/MejarAdobo/cubiture" class="card-link"><h2>Cubiture</h2></a>
 			<img src={cubiture} alt="Cubiture" />
-			<div>
+			<div class="card-desc">
 				<p>
 					This is my project for my Final Project course in ITAS: Web and Mobile Development at
 					Vancouver Island University.
@@ -95,5 +101,9 @@
 		<a href="https://github.com/MejarAdobo">GitHub</a>
 		<p>•</p>
 		<a href="https://www.linkedin.com/in/mejares-ebes">LinkedIn</a>
+		<p>•</p>
+		<button
+			onclick={backToTop}>Back to Top</button
+		>
 	</footer>
 </main>
