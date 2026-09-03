@@ -147,6 +147,7 @@ footer {
 		width: max-content;
 		background-color: inherit;
 		border: none;
+		font-size: clamp(0.75rem, 2vw, 1rem);
 		text-decoration: underline;
 		text-decoration-color: var(--accent);
 		text-decoration-thickness: 2px;
