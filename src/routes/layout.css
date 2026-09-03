@@ -5,9 +5,9 @@
 }
 
 :root {
-	--light: oklch(0.9497 0.0084 56.31);
-	--dark: oklch(0.2308 0 0);
-	--accent: #57534d;
+	--light: oklch(0.9437 0.0086 84.57);
+	--dark: oklch(0.1882 0.0099 116.55);
+	--accent: oklch(0.742 0.1069 121.24);
 }
 
 /* Classes */
@@ -27,14 +27,9 @@
 		width: max-content;
 		background-color: inherit;
 		border: none;
-	}
-
-	button:hover {
 		text-decoration: underline;
-	}
-
-	a:hover {
-		text-decoration: underline;
+		text-decoration-color: var(--accent);
+		text-decoration-thickness: 2px;
 	}
 }
 
@@ -76,10 +71,10 @@
 	color: inherit;
 	display: block;
 	font-size: clamp(0.8rem, 2vw, 1rem);
+	text-decoration: none;
 
 	&:hover {
 		background-color: var(--accent);
-		color: var(--light);
 		border-color: var(--dark);
 	}
 }
@@ -114,6 +109,13 @@ a {
 	color: var(--dark);
 }
 
+a {
+	font-size: clamp(0.75rem, 2vw, 1rem);
+	text-decoration: underline;
+	text-decoration-color: var(--accent);
+	text-decoration-thickness: 2px;
+}
+
 hr {
 	width: 100%;
 	margin-block: 15px;
@@ -125,25 +127,19 @@ footer {
 	gap: 1rem;
 	align-items: center;
 
-	a:hover {
-		text-decoration: underline;
-	}
-
 	button {
 		font-weight: normal;
 		width: max-content;
 		background-color: inherit;
 		border: none;
+		text-decoration: underline;
+		text-decoration-color: var(--accent);
+		text-decoration-thickness: 2px;
 	}
 
 	button:hover {
-		text-decoration: underline;
-	}
-}
 
-/* Link */
-a {
-	text-decoration: none;
+	}
 }
 
 /* Copy this from https://piccalil.li/blog/a-more-modern-css-reset/ */

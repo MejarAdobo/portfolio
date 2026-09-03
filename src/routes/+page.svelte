@@ -22,9 +22,9 @@
 			A Full Stack Developer and a recent graduate of the ITAS: Web and Mobile Development Program
 			at Vancouver Island University
 		</p>
-		<a href="https://github.com/MejarAdobo">GitHub: MejarAdobo</a>
-		<a href="https://www.linkedin.com/in/mejares-ebes">LinkedIn: Mejares Ebes</a>
-		<button onclick={copyEmail}>Email: momoy.dev@proton.me</button>
+		<span>GitHub: <a href="https://github.com/MejarAdobo">MejarAdobo</a></span>
+		<span>LinkedIn: <a href="https://www.linkedin.com/in/mejares-ebes">Mejares Ebes</a></span>
+		<span>Email: <button onclick={copyEmail}>momoy.dev@proton.me</button></span>
 	</div>
 
 	<!-- Projects -->
