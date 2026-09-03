@@ -30,6 +30,12 @@
 		text-decoration: underline;
 		text-decoration-color: var(--accent);
 		text-decoration-thickness: 2px;
+		text-underline-offset: 3px;
+	}
+
+	button:hover {
+		background-color: var(--accent);
+		text-underline-offset: 0;
 	}
 }
 
@@ -84,7 +90,10 @@
 }
 
 .card-link:hover {
-	text-decoration: underline;
+	h2 {
+		max-width: fit-content;
+		background-color: var(--accent);
+	}
 }
 
 .card-desc {
@@ -114,6 +123,12 @@ a {
 	text-decoration: underline;
 	text-decoration-color: var(--accent);
 	text-decoration-thickness: 2px;
+	text-underline-offset: 3px;
+}
+
+a:hover {
+	background-color: var(--accent);
+	text-underline-offset: 0;
 }
 
 hr {
@@ -138,7 +153,7 @@ footer {
 	}
 
 	button:hover {
-
+		background-color: var(--accent);
 	}
 }
 
