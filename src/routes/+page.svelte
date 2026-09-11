@@ -102,10 +102,10 @@
 				    I'm am running a Homelab on an old Dell Optiplex Desktop.
 				</p>
 				<p>
-				    I installed Proxmox which was recommended to me by my friend and instrutors, and using TailScale to access the server from my devices.
+				    I installed Proxmox which was recommended to me by my friend and instrutors, and I am using TailScale to access the server from my devices.
 				</p>
 				<p>
-					I am currently running these services on the server.
+					I am currently running these services on the server:
 				</p>
 				<ul>
 				    <li>Debian VM which I deploy my web applications such as this portfolio, and also deployed my GoldStarBoard applications.</li>
@@ -113,6 +113,12 @@
 					<li>Cloudflared LXC for tunneling my web applications</li>
 					<li>Navidrome LXC for streaming my music</li>
 					<li>Jellyfin LXC for streaming my movie and TV shows</li>
+				</ul>
+				<p>These will be the services I will be planning to add in the future:</p>
+				<ul>
+					<li>Immich LXC to store my images</li>
+					<li>AdGuard Home LXC for ad blocking</li>
+					<li>Ollama LXC for running AI models (If my hardware is upgraded)</li>
 				</ul>
 			</div>
 		</div>
