@@ -1,6 +1,8 @@
 <script lang="ts">
 	import gsb from '#lib/assets/gsb.png';
 	import cubiture from '#lib/assets/cubiture.png';
+	import homelab from '#lib/assets/homelab.webp';
+
 
 	// Copy my email when clicked
 	const copyEmail = () => {
@@ -91,6 +93,28 @@
 				</p>
 			</div>
 			<a href="https://github.com/MejarAdobo/cubiture" class="button-link">View Source in GitHub</a>
+		</div>
+		<div class="card">
+			<h2>Homelab</h2>
+			<img src={homelab} alt="Homelab" />
+			<div class="card-desc">
+				<p>
+				    I'm am running a Homelab on an old Dell Optiplex Desktop.
+				</p>
+				<p>
+				    I installed Proxmox which was recommended to me by my friend and instrutors, and using TailScale to access the server from my devices.
+				</p>
+				<p>
+					I am currently running these services on the server.
+				</p>
+				<ul>
+				    <li>Debian VM which I deploy my web applications such as this portfolio, and also deployed my GoldStarBoard applications.</li>
+					<li>Postgres LXC to host my postgres databases</li>
+					<li>Cloudflared LXC for tunneling my web applications</li>
+					<li>Navidrome LXC for streaming my music</li>
+					<li>Jellyfin LXC for streaming my movie and TV shows</li>
+				</ul>
+			</div>
 		</div>
 	</div>
 
